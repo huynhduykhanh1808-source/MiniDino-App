@@ -279,3 +279,80 @@
 .mdWin .hmCards .hmCardLink button{border-radius:0}
 .mdWin .hmCtas{width:100%;flex-wrap:wrap}
 .mdWin .hmBtn{font-size:12px;padding:0 8px;gap:5px}
+/* RC23: fixed home viewport; no changes to outer launcher chrome. */
+.mdWin .hmPage{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);grid-template-rows:minmax(0,1fr) 244px;gap:8px;padding:6px;box-sizing:border-box;overflow:hidden;height:100%;min-height:0;background:#091813}
+.mdWin .hmHero{grid-column:1/-1;min-height:0;min-width:0;align-items:flex-end;border:1px solid #667b55;overflow:hidden}
+.mdWin .hmHeroArt{object-fit:cover;object-position:center center}
+.mdWin .hmHeroBody{padding:18px 24px 32px;width:100%;max-width:100%;position:relative}
+.mdWin .hmBrand{width:340px;max-height:135px;object-fit:contain;object-position:left center}
+.mdWin .hmTitle{font-size:21px;line-height:1.2}.mdWin .hmText{font-size:14px;margin:8px 0 14px;max-width:460px}
+.mdWin .hmBtn.play{background:transparent url('images/buttons/play-bg.webp') center/100% 100% no-repeat;border:0;color:#f4ffcf;width:235px;height:55px;font-size:19px;font-weight:800;box-shadow:none}
+.mdWin .hmCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:7px;min-height:0;overflow:auto}
+.mdWin .hmCards .hmCardLink{aspect-ratio:auto;min-height:0;border-color:#80794e}
+.mdWin .hmCards .hmCardLink button,.mdWin .hmCards .hmCardLink button:not(:disabled){inset:auto 0 0;transform:none!important;width:100%;max-width:100%;flex-direction:row;justify-content:flex-start;padding:8px;gap:6px;background:linear-gradient(transparent,#07130fee);color:#f3e1a4;font-size:14px;font-style:normal;line-height:1.2}
+.mdWin .hmCards .hmCardLink button svg{width:23px;height:23px}.mdWin .hmCards .hmCardLink button:hover:not(:disabled){transform:none!important}
+.hmNews{min-width:0;min-height:0;overflow:hidden;border:1px solid #536c54;border-radius:8px;background:#0c2018;padding:7px;display:grid;grid-template-rows:31px repeat(3,minmax(0,1fr));gap:3px;color:#edf2e9}
+.hmNewsHead{display:flex;align-items:center;justify-content:space-between;color:#efdc9b;padding:0 4px;font-size:18px}.hmNewsHead button{font-size:12px;color:#efdc9b;background:transparent;border:0;cursor:pointer}
+.hmNewsRow{display:flex;align-items:center;text-align:left;gap:9px;min-height:0;min-width:0;padding:4px;border:0;border-top:1px solid #31493a;background:transparent;color:inherit;cursor:pointer;overflow:hidden}.hmNewsRow:hover{background:#1c3426}.hmNewsRow img{width:34%;height:100%;object-fit:cover;border-radius:5px}.hmNewsCopy{min-width:0;display:grid;gap:2px}.hmNewsCopy strong,.hmNewsCopy small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hmNewsCopy strong{font-size:14px}.hmNewsCopy small{font-size:11px;color:#c1cfbf}.hmNewsCopy small:first-child{color:#e3c97f}
+/* RC23: fixed home viewport; no changes to outer launcher chrome. */
+.mdWin .hmPage{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);grid-template-rows:minmax(0,1fr) 244px;gap:8px;padding:6px;box-sizing:border-box;overflow:hidden;height:100%;min-height:0;background:#091813}
+.mdWin .hmHero{grid-column:1/-1;min-height:0;min-width:0;align-items:flex-end;border:1px solid #667b55;overflow:hidden}
+.mdWin .hmHeroArt{object-fit:cover;object-position:center center}
+.mdWin .hmHeroBody{padding:18px 24px 32px;width:100%;max-width:100%;position:relative}
+.mdWin .hmBrand{width:340px;max-height:135px;object-fit:contain;object-position:left center}
+.mdWin .hmTitle{font-size:21px;line-height:1.2}.mdWin .hmText{font-size:14px;margin:8px 0 14px;max-width:460px}
+.mdWin .hmBtn.play{background:transparent url('images/buttons/play-bg.webp') center/100% 100% no-repeat;border:0;color:#f4ffcf;width:235px;height:55px;font-size:19px;font-weight:800;box-shadow:none}
+.mdWin .hmCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:7px;min-height:0;overflow:auto}
+.mdWin .hmCards .hmCardLink{aspect-ratio:auto;min-height:0;border-color:#80794e}
+.mdWin .hmCards .hmCardLink button,.mdWin .hmCards .hmCardLink button:not(:disabled){inset:auto 0 0;transform:none!important;width:100%;max-width:100%;flex-direction:row;justify-content:flex-start;padding:8px;gap:6px;background:linear-gradient(transparent,#07130fee);color:#f3e1a4;font-size:14px;font-style:normal;line-height:1.2}
+.mdWin .hmCards .hmCardLink button svg{width:23px;height:23px}.mdWin .hmCards .hmCardLink button:hover:not(:disabled){transform:none!important}
+.hmNews{min-width:0;min-height:0;overflow:hidden;border:1px solid #536c54;border-radius:8px;background:#0c2018;padding:7px;display:grid;grid-template-rows:31px repeat(3,minmax(0,1fr));gap:3px;color:#edf2e9}
+.hmNewsHead{display:flex;align-items:center;justify-content:space-between;color:#efdc9b;padding:0 4px;font-size:18px}.hmNewsHead button{font-size:12px;color:#efdc9b;background:transparent;border:0;cursor:pointer}
+.hmNewsRow{display:flex;align-items:center;text-align:left;gap:9px;min-height:0;min-width:0;padding:4px;border:0;border-top:1px solid #31493a;background:transparent;color:inherit;cursor:pointer;overflow:hidden}.hmNewsRow:hover{background:#1c3426}.hmNewsRow img{width:34%;height:100%;object-fit:cover;border-radius:5px}.hmNewsCopy{min-width:0;display:grid;gap:2px}.hmNewsCopy strong,.hmNewsCopy small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hmNewsCopy strong{font-size:14px}.hmNewsCopy small{font-size:11px;color:#c1cfbf}.hmNewsCopy small:first-child{color:#e3c97f}
+.stage.mdWin.mdMain .hmPage{padding:6px;gap:8px;background:#091813}.stage.mdWin.mdMain .hmHero{border-color:#667b55}.stage.mdWin .hmHeroBody{padding:18px 24px 32px}.stage.mdWin .hmBrand{width:340px;max-height:135px;margin:0}.stage .hmHeroBody .stable-slot:has(.hmBrand){height:145px;width:350px}.stage .hmHeroBody .stable-slot:has(.hmTitle){height:32px}.stage .hmHeroBody .stable-slot:has(.hmText){height:36px}.stage.mdWin.mdMain .hmTitle{font-size:21px}.stage.mdWin .hmCtas .stable-slot{height:55px;width:235px}.stage.mdWin.mdMain .hmBtn.play{height:55px;font-size:19px}.stage.mdWin .hmCards .hmCardLink{aspect-ratio:auto}.stage.mdWin .hmHeroArt{object-position:center}.stage.mdWin .hmCards .hmCardLink button{font-size:14px}
+/* RC24: consistent asset framing and motion, independent of image borders. */
+.stage.mdWin.mdMain .hmPage,.mdWin .hmPage{grid-template-rows:minmax(0,1fr) minmax(220px,36%);grid-template-columns:minmax(0,42fr) minmax(0,58fr);padding:6px;gap:8px;width:100%;box-sizing:border-box}
+.stage.mdWin .hmHeroBody,.mdWin .hmHeroBody{padding:12px 24px 24px;box-sizing:border-box}
+.stage.mdWin .hmHeroArt,.mdWin .hmHeroArt{object-position:right center}
+.stage.mdWin .hmBrand{width:340px;max-height:120px}.stage .hmHeroBody .stable-slot:has(.hmBrand){height:120px}
+.stage.mdWin.mdMain .hmBtn.play,.mdWin .hmBtn.play,.stage.mdWin.mdMain .hmBtn.play:hover,.mdWin .hmBtn.play:hover{background:transparent url('images/buttons/play-bg.webp') center/100% 100% no-repeat!important;border:0!important;color:#f5ffda;box-shadow:none;transition:translate 200ms ease,filter 200ms ease;}
+.mdWin .hmBtn.play:hover:not(:disabled){translate:0 -2px;filter:brightness(1.12) drop-shadow(0 2px 5px #a4e84a55)}.mdWin .hmBtn.play:active:not(:disabled){translate:0 1px;filter:brightness(.97)}
+.mdWin .hmCards{overflow:visible;padding:0;gap:8px}.mdWin .hmCards .hmCardLink{position:relative;overflow:hidden;isolation:isolate;border:1px solid #82754b;border-radius:9px;box-sizing:border-box;min-width:0;min-height:0;transition:translate 200ms,border-color 200ms,box-shadow 200ms}.mdWin .hmCards .hmCardLink>img{border:0;border-radius:0;object-fit:cover;object-position:center;transition:scale 200ms,filter 200ms}.mdWin .hmCards .hmCardLink:hover{translate:0 -2px;border-color:#e3c77d;box-shadow:0 3px 9px #0006}.mdWin .hmCards .hmCardLink:hover>img{scale:1.03;filter:brightness(1.06)}
+.mdWin .hmCards .hmCardLink button,.mdWin .hmCards .hmCardLink button:hover:not(:disabled){inset:auto 0 0!important;width:100%;max-width:100%;max-height:none;height:auto!important;justify-content:flex-start;flex-direction:row;transform:none!important;color:#f3e1a4;background:linear-gradient(transparent,#07130ff2)!important;padding:10px 9px;border:0;box-sizing:border-box}.mdWin .hmCards .hmCardLink button:after{content:'›';margin-left:auto;font-size:21px;transition:translate 200ms}.mdWin .hmCards .hmCardLink:hover button:after{translate:2px 0}
+.hmNewsHead strong{display:flex;align-items:center;gap:7px}.hmNewsHead svg{width:24px;height:24px;color:#eac76b}.hmNewsHead button:hover{color:#fff0b7}.hmNewsRow{border-radius:5px;transition:background 200ms}.newsThumb{position:relative;flex:0 0 34%;height:100%;min-height:0;overflow:hidden;border-radius:5px}.hmNewsRow .newsThumb img{width:100%;height:100%;margin:0;display:block;object-fit:cover;transition:scale 200ms}.hmNewsRow:hover .newsThumb img{scale:1.03}.newsCategory{position:absolute;top:4px;left:4px;background:#236749;color:#ffffff;border-radius:3px;padding:2px 5px;font-size:10px;line-height:1.2}.hmNewsCopy{flex:1}.hmNewsCopy small:first-child{color:#c1cfbf}
+.newsReader{padding:0;width:min(850px,90vw);max-height:85vh;overflow:hidden;box-sizing:border-box}.readerHead{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:#172d22;border-bottom:1px solid #536c54;color:#efdc9b}.readerHead .readerClose{margin:0;width:36px;height:36px;font-size:25px;line-height:1;background:transparent;border:1px solid #536c54;border-radius:6px;color:#eee;cursor:pointer}.readerHead .readerClose:hover{background:#405449}.readerBody{padding:20px;max-height:calc(85vh - 62px);overflow:auto;box-sizing:border-box}.readerBody .hmNewsRow{display:flex;width:100%;height:112px;margin:0 0 10px;padding:8px;border:1px solid #40554a;gap:14px}.readerBody .hmNewsCopy strong{font-size:17px;white-space:normal}.readerBody .hmNewsCopy small{font-size:13px;white-space:normal}.readerBody .readerCategory{display:inline-block;background:#236749;color:#fff;padding:3px 8px;border-radius:4px}.readerBody h1{line-height:1.25;margin:8px 0}.readerBody blockquote{border-left:3px solid #b69b54;padding-left:16px}.readerBody>img{object-fit:contain;max-height:360px}.readerBody p{line-height:1.75}
+@media(prefers-reduced-motion:reduce){.mdWin .hmBtn.play,.mdWin .hmCards .hmCardLink,.mdWin .hmCards .hmCardLink>img,.hmNewsRow,.hmNewsRow img{transition:none!important;translate:none!important;scale:none!important}}
+/* RC25: shared motion and typography; preserve editor selection outlines. */
+.mdWin .hmPage{font-family:'Segoe UI',Arial,sans-serif;--home-motion:220ms cubic-bezier(.2,.75,.25,1)}
+.mdWin .hmPage button,.mdWin .hmPage h1,.mdWin .hmPage p{font-family:inherit}
+.stage.mdWin .hmHeroArt,.mdWin .hmHeroArt{object-position:50% 0%;object-fit:cover}
+.mdWin .hmHero:after{background:linear-gradient(90deg,#06140b70 0%,#06140b20 43%,transparent 58%)}
+.stage.mdWin .hmBrand,.mdWin .hmBrand{width:370px;max-height:145px;margin:0;filter:drop-shadow(0 2px 5px #0009)}
+.stage .hmHeroBody .stable-slot:has(.hmBrand){height:145px;width:375px}
+.stage.mdWin .hmHeroBody,.mdWin .hmHeroBody{padding:12px 32px 30px;max-width:52%}
+.stage.mdWin.mdMain .hmTitle,.mdWin .hmTitle{font-size:20px;font-weight:700;color:#fff;text-shadow:0 2px 4px #000}
+.stage.mdWin.mdMain .hmText,.mdWin .hmText{font-size:15px;font-weight:650;color:#fff;line-height:1.45;text-shadow:0 1px 4px #000,0 2px 6px #000;margin:4px 0 10px}
+.stage.mdWin.mdMain .hmBtn.play,.mdWin .hmBtn.play{display:flex;align-items:center;justify-content:center;gap:10px;padding:0 18px;box-sizing:border-box;width:250px;height:61px;background-size:contain!important;font-size:19px;line-height:1;letter-spacing:.2px;text-shadow:0 2px 3px #000;transition:translate var(--home-motion),scale var(--home-motion),filter var(--home-motion)!important}
+.stage.mdWin .hmCtas .stable-slot{width:250px;height:61px}
+.stage.mdWin.mdMain .hmBtn.play:hover:not(:disabled),.mdWin .hmBtn.play:hover:not(:disabled){translate:0 -3px;scale:1.025;filter:brightness(1.12) drop-shadow(0 3px 6px #85d74355)}
+.stage.mdWin.mdMain .hmBtn.play:active:not(:disabled),.mdWin .hmBtn.play:active:not(:disabled){translate:0 1px;scale:.97;filter:brightness(.98)}
+.mdWin .hmBtn.play svg{flex:none;width:20px;height:20px}
+.mdWin .hmPage button:not(.editor-selected):focus:not(:focus-visible),.hmNewsHead button:focus:not(:focus-visible){outline:none!important;box-shadow:none!important}
+.mdWin .hmPage button:focus-visible:not(.editor-selected),.hmNewsHead button:focus-visible{outline:1px solid #a7d6a8!important;outline-offset:-2px;box-shadow:none!important}
+.mdWin .hmNewsHead button,.hmNewsHead button{appearance:none;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0;padding:4px 2px;color:#eac76b;font:600 13px 'Segoe UI',Arial,sans-serif;transition:translate var(--home-motion,220ms),color var(--home-motion,220ms)}
+.hmNewsHead button:hover{translate:2px 0;color:#fff0b7}.hmNewsHead button:active{translate:0 1px}
+.mdWin .hmCards .hmCardLink,.mdWin .hmCards .hmCardLink>img,.hmNewsRow,.hmNewsRow .newsThumb img{transition:translate var(--home-motion,220ms),scale var(--home-motion,220ms),filter var(--home-motion,220ms),background-color var(--home-motion,220ms),border-color var(--home-motion,220ms)}
+.mdWin .hmCards .hmCardLink:active{translate:0 1px;scale:.99}.hmNewsRow:hover{translate:0 -1px}.hmNewsRow:active{translate:0 1px}.hmNewsRow:hover strong{color:#f9e7ad}
+.mdWin .hmDots button{width:9px;height:9px;border-radius:10px;transition:width var(--home-motion),background-color var(--home-motion)}.mdWin .hmDots button[aria-pressed=true]{width:23px;background:#eac76b}.mdWin .hmDots button:hover{background:#f6e2a3}
+.mdWin .hmHeroArt.banner-enter{animation:rc25-fade 800ms ease both!important}@keyframes rc25-fade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.mdWin .hmPage *:not(.decor-particle):not(.decor-sway), .hmNewsRow *{transition:none!important;animation:none!important}.mdWin .hmBtn.play:hover,.mdWin .hmBtn.play:active,.mdWin .hmCards .hmCardLink:hover,.hmNewsRow:hover{translate:none!important;scale:none!important}}
+
+/* RC29: neutral modern cards, preserve green news tags and play button. */
+.mdWin .hmCards .hmCardLink{background:#1b2229;border-color:#29343d}.mdWin .hmCards .hmCardLink:hover{border-color:#60766e}.mdWin .hmCards .hmCardLink button,.mdWin .hmCards .hmCardLink button:hover:not(:disabled){color:#f1f4f6;background:linear-gradient(transparent,#101418f5)!important}.hmNews{background:#1b2229!important;border-color:#29343d!important}.hmNewsRow{border-color:#29343d;background:#1b2229;color:#f1f4f6}.hmNewsRow:hover{background:#25313a}.hmNewsRow:hover strong{color:#fff}.hmNewsCopy small{color:#9ba7b4}.newsCategory{background:#236749;color:white}.newsCropFrame{position:relative;width:min(100%,360px);aspect-ratio:2.6;overflow:hidden;border:1px solid #52645c;border-radius:6px;cursor:grab;touch-action:none}.newsCropFrame:active{cursor:grabbing}.newsCropFrame img{pointer-events:none;user-select:none}.hmNewsRow .newsThumb img{border-radius:0}
+
+/* RC30: compositor-friendly hover and banner crossfade. */
+.mdWin .hmBrand{transition:translate 250ms ease,scale 250ms ease,filter 250ms ease;transform-origin:center center}
+.mdWin .hmBrand:hover{translate:0 -4px;scale:1.05;filter:brightness(1.08) drop-shadow(0 5px 7px #0009)!important}
+.mdWin .hmHeroArt.banner-enter{animation:rc30-fade 1200ms ease-in-out both!important}
+@keyframes rc30-fade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.mdWin .hmBrand{transition:none}.mdWin .hmHeroArt.banner-enter{animation:none!important}}

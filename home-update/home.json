@@ -11,12 +11,6 @@
     },
     {
       "image": "images/banner/4.webp"
-    },
-    {
-      "image": "images/banner/5.webp"
-    },
-    {
-      "image": "images/banner/6.webp"
     }
   ],
   "cards": [
@@ -46,16 +40,84 @@
       "label": "PLAY NOW",
       "link": "",
       "kind": "play"
+    }
+  ],
+  "layout": "rc23",
+  "news": [
+    {
+      "id": "welcome-0",
+      "category": "Cộng đồng",
+      "title": "Mini Dino – Cùng sinh tồn, cùng sẻ chia",
+      "summary": "Sân chơi miễn phí, công bằng và thân thiện.",
+      "image": "images/news/1.webp",
+      "author": "Mini Dino Team",
+      "date": "",
+      "visible": true,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mini Dino hướng đến một cộng đồng sinh tồn tôn trọng lẫn nhau. Mọi người chơi đều có cơ hội bình đẳng, không cần nạp tiền để có lợi thế."
+        },
+        {
+          "type": "h2",
+          "text": "Cùng xây dựng cộng đồng"
+        },
+        {
+          "type": "p",
+          "text": "Hãy chia sẻ kinh nghiệm, hỗ trợ người mới và tôn trọng quy định máy chủ."
+        }
+      ],
+      "cropRefWidth": 358,
+      "cropX": 0,
+      "cropY": 0
     },
     {
-      "label": "Join our Discord",
-      "kind": "discord",
-      "link": "https://discord.gg/minidino"
+      "id": "welcome-1",
+      "category": "Cẩm nang",
+      "title": "Hướng dẫn sinh tồn cơ bản trong The Isle",
+      "summary": "Chuẩn bị cho hành trình sinh tồn của bạn.",
+      "image": "images/news/2.webp",
+      "author": "Mini Dino Team",
+      "date": "",
+      "visible": true,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Quan sát môi trường, tìm nguồn nước và thức ăn phù hợp với loài đang chơi. Tránh những khu vực nguy hiểm khi chưa có kinh nghiệm."
+        },
+        {
+          "type": "h2",
+          "text": "Cùng xây dựng cộng đồng"
+        },
+        {
+          "type": "p",
+          "text": "Lắng nghe âm thanh, giữ khoảng cách an toàn và tìm hiểu cơ chế của phiên bản trò chơi đang sử dụng."
+        }
+      ]
     },
     {
-      "label": "Visit our Website",
-      "kind": "web",
-      "link": "https://minidino.vn"
+      "id": "welcome-2",
+      "category": "Giới thiệu",
+      "title": "Miễn phí 100% – Công bằng cho mọi người",
+      "summary": "Không nạp tiền, không đặc quyền trả phí.",
+      "image": "images/news/3.webp",
+      "author": "Mini Dino Team",
+      "date": "",
+      "visible": true,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mini Dino là sân chơi miễn phí. Chúng tôi coi sự công bằng và tinh thần cộng đồng là nền tảng."
+        },
+        {
+          "type": "h2",
+          "text": "Cùng xây dựng cộng đồng"
+        },
+        {
+          "type": "p",
+          "text": "Hãy cùng xây dựng môi trường chơi văn minh và hỗ trợ nhau trong quá trình sinh tồn."
+        }
+      ]
     }
   ],
   "moving": true,
@@ -64,64 +126,9 @@
   },
   "interval": 10,
   "dotColor": "#ffffff",
-  "title": "The Isle Community Server",
-  "description": "A friendly and balanced The Isle server focused on realistic survival, fair play, and an active community.",
+  "title": "Máy chủ The Isle Evrima vì cộng đồng",
+  "description": "Miễn phí 100% · Công bằng · Hỗ trợ tận tâm",
   "titleStyle": {},
   "descriptionStyle": {},
-  "decorations": [
-    {
-      "before": "button2",
-      "x": 264,
-      "y": 552,
-      "w": 169,
-      "h": 120,
-      "opacity": 85,
-      "keepRatio": true,
-      "speed": 8,
-      "name": "Sét phân nhánh 1",
-      "effect": "storm",
-      "image": "images/decorations/1.webp",
-      "animated": true
-    },
-    {
-      "before": "button2",
-      "x": 4,
-      "y": 548,
-      "w": 246,
-      "h": 140,
-      "opacity": 85,
-      "keepRatio": true,
-      "speed": 8,
-      "name": "Thiên thạch rực cháy 1",
-      "effect": "meteorburst",
-      "image": "images/decorations/2.webp",
-      "animated": true
-    },
-    {
-      "before": "button2",
-      "x": 262,
-      "y": 546,
-      "w": 246,
-      "h": 143,
-      "opacity": 85,
-      "keepRatio": false,
-      "speed": 8,
-      "name": "Thiên thạch 1",
-      "effect": "meteor"
-    },
-    {
-      "before": "button2",
-      "x": 0,
-      "y": 468,
-      "w": 1024,
-      "h": 220,
-      "opacity": 85,
-      "keepRatio": false,
-      "speed": 3,
-      "name": "Tàn lửa 1",
-      "effect": "ember",
-      "particleSize": 112,
-      "density": 24
-    }
-  ]
+  "decorations": []
 }
