@@ -13,8 +13,10 @@
     "images/cards/3.webp": "a02d5fdee1e21b339704c04ee66061cfca94294d0d6e830f10aff62af8e0fee9",
     "images/cards/4.webp": "151ceae28d79d3c0c50efa4fca5ee1b6c3dc1b02b6317022923cc7965517055e",
     "images/logo/1.webp": "cd79e65e7b94be04327687621ce7e528c1c0f369807c5e433fa9c4a37cdbb000",
-    "home.json": "e471fa59f9ab7368e7b750b5b62a030c3b900a030aad58f8f7c368de8e06f096",
+    "images/decorations/1.webp": "7cc0a1b7dec951e3aa1844b02c235e70c3015ef23d32b5aeb5956986b436d63a",
+    "images/decorations/2.webp": "33d7125386e687540b4cade852b1b3b4482f5f83f86609ddbdb67bbd22f66b9c",
+    "home.json": "3065acbfd6adeef0252cdd7b380bae5526f02bd6be8b53aa20441061de7f81bd",
     "home.css": "0c535cc88cd8cc48e911b4758bec7fd8be2e89b61b0cc73c2dfee77be9f8076a",
-    "decorations.css": "0b26b8b583d632d83bb8d05c1d804ac8ee71cc33d8c55ed645e37738748708aa"
+    "decorations.css": "de7cfae48121391e887010791917a661e95d5256e5b1945343ea27b03c1c6c1c"
   }
 }

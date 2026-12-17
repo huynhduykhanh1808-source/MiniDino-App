@@ -71,31 +71,57 @@
   "decorations": [
     {
       "before": "button2",
-      "x": 0,
-      "y": 0,
-      "w": 1024,
-      "h": 688,
+      "x": 264,
+      "y": 552,
+      "w": 169,
+      "h": 120,
       "opacity": 85,
-      "keepRatio": false,
+      "keepRatio": true,
       "speed": 8,
-      "name": "Mưa rừng",
-      "effect": "rain",
-      "wind": 0,
-      "density": 10,
-      "particleSize": 100
+      "name": "Sét phân nhánh 1",
+      "effect": "storm",
+      "image": "images/decorations/1.webp",
+      "animated": true
     },
     {
       "before": "button2",
-      "x": -1,
-      "y": 407,
-      "w": 1024,
-      "h": 293,
+      "x": 4,
+      "y": 548,
+      "w": 246,
+      "h": 140,
+      "opacity": 85,
+      "keepRatio": true,
+      "speed": 8,
+      "name": "Thiên thạch rực cháy 1",
+      "effect": "meteorburst",
+      "image": "images/decorations/2.webp",
+      "animated": true
+    },
+    {
+      "before": "button2",
+      "x": 262,
+      "y": 546,
+      "w": 246,
+      "h": 143,
       "opacity": 85,
       "keepRatio": false,
       "speed": 8,
-      "name": "Tàn lửa",
+      "name": "Thiên thạch 1",
+      "effect": "meteor"
+    },
+    {
+      "before": "button2",
+      "x": 0,
+      "y": 468,
+      "w": 1024,
+      "h": 220,
+      "opacity": 85,
+      "keepRatio": false,
+      "speed": 3,
+      "name": "Tàn lửa 1",
       "effect": "ember",
-      "particleSize": 108
+      "particleSize": 112,
+      "density": 24
     }
   ]
 }
