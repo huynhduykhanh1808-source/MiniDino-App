@@ -49,10 +49,12 @@
     },
     {
       "label": "Join our Discord",
+      "kind": "discord",
       "link": "https://discord.gg/minidino"
     },
     {
       "label": "Visit our Website",
+      "kind": "web",
       "link": "https://minidino.vn"
     }
   ],
@@ -65,5 +67,31 @@
   "title": "The Isle Community Server",
   "description": "A friendly and balanced The Isle server focused on realistic survival, fair play, and an active community.",
   "titleStyle": {},
-  "descriptionStyle": {}
+  "descriptionStyle": {},
+  "decorations": [
+    {
+      "name": "Lá rơi",
+      "effect": "leaves",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 688,
+      "opacity": 55,
+      "speed": 8,
+      "keepRatio": false,
+      "flip": false
+    },
+    {
+      "name": "Bụi rừng",
+      "effect": "dust",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 688,
+      "opacity": 55,
+      "speed": 10,
+      "keepRatio": false,
+      "flip": false
+    }
+  ]
 }
