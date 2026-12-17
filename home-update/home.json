@@ -70,28 +70,16 @@
   "descriptionStyle": {},
   "decorations": [
     {
-      "name": "Lá rơi",
-      "effect": "leaves",
+      "before": "button2",
       "x": 0,
       "y": 0,
       "w": 1024,
       "h": 688,
-      "opacity": 55,
+      "opacity": 85,
+      "keepRatio": false,
       "speed": 8,
-      "keepRatio": false,
-      "flip": false
-    },
-    {
-      "name": "Bụi rừng",
-      "effect": "dust",
-      "x": 0,
-      "y": 0,
-      "w": 1024,
-      "h": 688,
-      "opacity": 55,
-      "speed": 10,
-      "keepRatio": false,
-      "flip": false
+      "name": "Tàn lửa",
+      "effect": "ember"
     }
   ]
 }
