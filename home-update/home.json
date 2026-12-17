@@ -1,0 +1,67 @@
+{
+  "banners": [
+    {
+      "image": "images/banner/1.webp"
+    },
+    {
+      "image": "images/banner/2.webp"
+    },
+    {
+      "image": "images/banner/3.webp"
+    },
+    {
+      "image": "images/banner/4.webp"
+    },
+    {
+      "image": "images/banner/5.webp"
+    },
+    {
+      "image": "images/banner/6.webp"
+    }
+  ],
+  "cards": [
+    {
+      "label": "LEADERBOARD",
+      "image": "images/cards/1.webp",
+      "link": "https://minidino.vn/leaderboard"
+    },
+    {
+      "label": "CLANS",
+      "image": "images/cards/2.webp",
+      "link": "https://minidino.vn/clans"
+    },
+    {
+      "label": "WEBSITE",
+      "image": "images/cards/3.webp",
+      "link": "https://minidino.vn"
+    },
+    {
+      "label": "DISCORD",
+      "image": "images/cards/4.webp",
+      "link": "https://discord.gg/minidino"
+    }
+  ],
+  "buttons": [
+    {
+      "label": "PLAY NOW",
+      "link": "",
+      "kind": "play"
+    },
+    {
+      "label": "Join our Discord",
+      "link": "https://discord.gg/minidino"
+    },
+    {
+      "label": "Visit our Website",
+      "link": "https://minidino.vn"
+    }
+  ],
+  "moving": true,
+  "logo": {
+    "image": "images/logo/1.webp"
+  },
+  "interval": 10,
+  "dotColor": "#ffffff",
+  "title": "The Isle Community Server",
+  "description": "A friendly and balanced The Isle server focused on realistic survival, fair play, and an active community."
+}

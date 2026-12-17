@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": null,
+  "files": {
+    "images/banner/1.webp": "8a60ac08e08d02e79141e44a297dc03226ee9209cfe20d0b5a205748cac978f1",
+    "images/banner/2.webp": "c683d0775bdece20208a34c948fcfd5531893f2aafb553632eb3ccbe3ba569df",
+    "images/banner/3.webp": "7acc3d03c4c968a29c9f98aefab2563a000b5a5f337e47187b0d735b147163a1",
+    "images/banner/4.webp": "d20c51348bfb3684fbbdb04dd4f179fcf4648540d0d70cd7619b5b9f04b7837d",
+    "images/banner/5.webp": "bb08f8ce49e8eda1d4b77dc7b64370369c7a32b4749a31099436f5f6a837bb54",
+    "images/banner/6.webp": "1d92b6b4ee7eaeb34cf17f185c49c55ef73edb09f84b6923e773d83e4240672a",
+    "images/cards/1.webp": "fcc8400a31f39e7a9eefbb54201716ccab6b569d8b83bdbe6fef8feb29f1867b",
+    "images/cards/2.webp": "456c643dbd6d609b9cf42bbdfc699507633c8f6c1f672c71888fc33608e7e045",
+    "images/cards/3.webp": "a02d5fdee1e21b339704c04ee66061cfca94294d0d6e830f10aff62af8e0fee9",
+    "images/cards/4.webp": "151ceae28d79d3c0c50efa4fca5ee1b6c3dc1b02b6317022923cc7965517055e",
+    "images/logo/1.webp": "cd79e65e7b94be04327687621ce7e528c1c0f369807c5e433fa9c4a37cdbb000",
+    "home.json": "b5e056a59be2a044faedead951c6af252df3532377eb587760b27998204743e0",
+    "home.css": "e6550cd1592a1a96c5dee55fb27ded83f6a154f01aaa2159270ce6e463182edc"
+  }
+}
