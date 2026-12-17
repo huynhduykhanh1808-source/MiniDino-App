@@ -63,5 +63,7 @@
   "interval": 10,
   "dotColor": "#ffffff",
   "title": "The Isle Community Server",
-  "description": "A friendly and balanced The Isle server focused on realistic survival, fair play, and an active community."
+  "description": "A friendly and balanced The Isle server focused on realistic survival, fair play, and an active community.",
+  "titleStyle": {},
+  "descriptionStyle": {}
 }

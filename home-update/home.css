@@ -203,3 +203,79 @@
 .mdMain .hmText{font-size:16px;font-weight:600;color:#fff;text-shadow:0 1px 3px #000,0 2px 5px #000;}
 .mdMain .hmHigh{flex-shrink:0;}
 @container (max-width:680px){.mdMain .hmHero{min-height:390px}.mdMain .hmTitle{font-size:25px}}
+
+.mdWin .hmHero{ border-radius: 12px; }
+.mdWin .hmHigh{ border-radius: 12px; }
+.mdWin .hmItem{ border-radius: 12px; }
+.mdWin .hmBtn{
+  box-shadow: var(--control-shadow);
+  transition: background-color 140ms, border-color 140ms, color 140ms, filter 140ms, box-shadow 140ms !important;
+}
+.mdWin .hmBtn:hover:not(:disabled){
+  filter: none; transform: none; box-shadow: none;
+}
+.mdWin .hmBtn:active:not(:disabled){
+  box-shadow: inset 0 1px 3px #0005; transform: none;
+}
+.mdWin .hmPage{gap:10px}
+.mdWin .hmHero{min-height:380px;border-radius:8px;box-shadow:none;align-items:flex-end}
+.mdWin .hmHero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0008,transparent 75%);pointer-events:none}
+.mdWin .hmHeroBody{z-index:2;padding:24px 28px 58px}
+.mdWin .hmBrand{width:145px;max-height:145px;object-fit:contain;margin:0 0 10px}
+.mdWin .hmTitle{font-size:27px}
+.mdWin .hmText{font-size:14px;font-weight:400}
+.mdWin .hmBtn{box-shadow:none;border-radius:6px}
+.hmDots{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:6px;z-index:3}
+.hmDots button{width:24px;height:5px;border:0;border-radius:4px;background:#ffffff70;padding:0}
+.hmDots button[aria-pressed=true]{background:#40df8c}
+.hmCards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.hmCards button{position:relative;aspect-ratio:1.78;overflow:hidden;border:1px solid #3a3d40;border-radius:7px;background:#222;padding:0;color:#fff}
+.hmCards img{width:100%;height:100%;object-fit:cover}
+.hmCards span{position:absolute;bottom:0;left:0;right:0;padding:8px;background:linear-gradient(transparent,#000b);display:flex;justify-content:space-between;align-items:center;font-weight:700;text-transform:uppercase;font-size:12px}
+.hmCards button:nth-child(1){color:#ff9859}
+.hmCards button:nth-child(2){color:#f4cf67}
+.hmCards button:nth-child(3){color:#53d5fa}
+.hmCards button:nth-child(4){color:#bca2ff}
+.mdWin .hmHigh{box-shadow:none}
+.hmCards button:disabled{opacity:.85;cursor:default}
+.mdWin .hmHeroArt{animation:none!important}
+.mdWin .hmHeroArt{animation:none!important}
+.mdWin .hmHeroArt,.mdWin .hmCards img{object-position:left top}
+.mdWin .hmPage{height:100%;min-height:0;display:flex;flex-direction:column}
+.mdWin .hmHero{flex:1 1 auto;min-height:320px}
+.mdWin .hmCards{flex:none}
+.mdWin .hmBrand{object-fit:contain;object-position:center}
+.mdWin .hmBtn.play{background:#d88d39;border:1px solid #e5a354;color:#fff}
+.mdWin .hmBtn.play:hover{background:#e49b48}
+.hmLaunchError{color:#ffb9a9;font-size:12px;margin-top:8px}
+.mdWin .hmHero{border:1px solid #55585c;box-shadow:none}
+.mdWin .hmCards .hmCardLink{position:relative;aspect-ratio:1.78;overflow:hidden;border:1px solid #55585c;border-radius:7px;background:#222}
+.mdWin .hmCards .hmCardLink img{display:block;pointer-events:none}
+.mdWin .hmCards .hmCardLink button{position:absolute;bottom:0;left:0;right:0;aspect-ratio:auto;display:flex;align-items:center;justify-content:center;gap:5px;padding:8px 2px;border:0;border-radius:0;background:#151719e8;color:#eee;font-family:'Bahnschrift','Arial Narrow','Segoe UI',sans-serif;font-weight:800;font-size:clamp(12px,1.5vw,19px);cursor:pointer}
+.mdWin .hmCards .hmCardLink button:hover{color:#ffac63;background:#242424}
+.mdWin .hmCards .hmCardLink button svg{flex-shrink:0;width:18px;height:18px}
+.mdWin .hmBtn.play{background:#df791d;border-color:#e99045}
+.mdWin .hmCards .hmCardLink button:focus-visible{outline:2px solid #ffac63;outline-offset:-2px}
+.mdWin .hmCards .hmCardLink img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:filter 180ms ease}
+.mdWin .hmCards .hmCardLink:hover img{filter:brightness(1.08)}
+.mdWin .hmCards .hmCardLink:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#080d17a6,transparent 75%);pointer-events:none}
+.mdWin .hmCards .hmCardLink button{z-index:1;inset:auto;left:4%;top:50%;transform:translateY(-50%);width:max-content;max-width:92%;padding:4px;background:transparent;flex-direction:column;gap:4px;overflow:visible;transition:transform 180ms ease,filter 180ms ease;color:#f4cf67;text-shadow:0 2px 5px #000;font-size:clamp(12px,1.65vw,22px);font-style:italic}
+.mdWin .hmCards .hmCardLink button span{position:static;background:none;padding:0;display:block;font:inherit;color:inherit}
+.mdWin .hmCards .hmCardLink button svg{width:clamp(26px,4vw,48px);height:clamp(26px,4vw,48px);filter:drop-shadow(0 2px 3px #0008)}
+.mdWin .hmCards .hmCardLink:nth-child(2) button{color:#9edaff}
+.mdWin .hmCards .hmCardLink:nth-child(3) button{color:#8cddff}
+.mdWin .hmCards .hmCardLink:nth-child(4) button{color:#b9a0ff}
+.mdWin .hmCards .hmCardLink button:hover{background:transparent;filter:brightness(1.2);transform:translateY(-50%) scale(1.05)}
+.mdWin .hmCards .hmCardLink{container-type:inline-size;min-width:0}
+.mdWin .hmCards .hmCardLink button{top:50%;bottom:auto;left:5%;right:auto;height:auto!important;min-height:0!important;max-height:88%;width:max-content;max-width:90%;padding:2px;gap:3px;line-height:1.1;justify-content:center;font-size:clamp(10px,8cqw,20px);transition:transform 180ms,filter 180ms!important}
+.mdWin .hmCards .hmCardLink button svg{width:clamp(22px,18cqw,44px);height:clamp(22px,18cqw,44px);flex:none}
+.mdWin .hmCards .hmCardLink button span{white-space:nowrap;line-height:1.15}
+.mdWin .hmHeroBody{padding:18px 24px 42px;max-width:100%;width:100%}
+.mdWin .hmBrand{width:181px;max-height:181px}
+.mdWin .hmTitle{font-size:32px}
+.mdWin .hmText{font-size:16px}
+.mdWin .hmCards .hmCardLink button:not(:disabled){transform:translateY(-50%)!important}
+.mdWin .hmCards .hmCardLink button:hover:not(:disabled){transform:translateY(-50%) scale(1.05)!important}
+.mdWin .hmCards .hmCardLink button{border-radius:0}
+.mdWin .hmCtas{width:100%;flex-wrap:wrap}
+.mdWin .hmBtn{font-size:12px;padding:0 8px;gap:5px}
