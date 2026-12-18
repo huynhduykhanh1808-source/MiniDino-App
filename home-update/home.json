@@ -154,5 +154,30 @@
   "description": "Miễn phí 100% · Công bằng · Hỗ trợ tận tâm",
   "titleStyle": {},
   "descriptionStyle": {},
-  "decorations": []
+  "decorations": [
+    {
+      "before": "button2",
+      "x": 0,
+      "y": 340,
+      "w": 1024,
+      "h": 348,
+      "opacity": 85,
+      "keepRatio": false,
+      "speed": 8,
+      "name": "Tàn lửa 1",
+      "effect": "ember"
+    },
+    {
+      "before": "button2",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 431,
+      "opacity": 85,
+      "keepRatio": false,
+      "speed": 8,
+      "name": "Đom đóm 1",
+      "effect": "firefly"
+    }
+  ]
 }
