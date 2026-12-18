@@ -356,3 +356,7 @@
 .mdWin .hmHeroArt.banner-enter{animation:rc30-fade 1200ms ease-in-out both!important}
 @keyframes rc30-fade{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.mdWin .hmBrand{transition:none}.mdWin .hmHeroArt.banner-enter{animation:none!important}}
+
+.stage.mdWin .hmHero,.stage.mdWin .hmCards .hmCardLink,.stage.mdWin .hmNews{border:1px solid #304536!important;border-radius:5px}.stage.mdWin .hmCards .hmCardLink,.stage.mdWin .hmNews{background:#111b14!important}.stage.mdWin .hmNewsRow{background:#0a100c!important;border:1px solid #26382b!important;border-radius:5px}.stage.mdWin .hmCards .hmCardLink button{font-family:"Segoe UI",sans-serif;font-weight:600;text-transform:none;background:linear-gradient(transparent,#050806dd)!important}.stage.mdWin .hmCards .hmCardLink:hover,.stage.mdWin .hmNewsRow:hover{border-color:#60766e!important}.stage.mdWin .hmNewsCopy small{color:#a4b0a7}.stage.mdWin .hmNewsRow strong{font-weight:600}.stage.mdWin .hmPage{font-family:"Segoe UI",sans-serif;color:#f2f5f2}
+
+.stage.mdWin .hmCards .hmCardLink button:after{content:none}.stage.mdWin .hmCards .hmCardLink button svg{width:30px;height:30px;flex-shrink:0}.stage.mdWin .hmCards .hmCardLink button svg.card-external{width:15px;height:15px;margin-left:auto}.stage.mdWin .hmCards .hmCardLink button{font-size:14px;text-shadow:0 1px 4px #000}.stage.mdWin .hmCards .hmCardLink button:hover:not(:disabled){color:inherit}

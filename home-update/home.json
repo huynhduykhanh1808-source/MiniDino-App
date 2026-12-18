@@ -15,24 +15,48 @@
   ],
   "cards": [
     {
-      "label": "LEADERBOARD",
+      "label": "Homepage",
       "image": "images/cards/1.webp",
-      "link": "https://minidino.vn/leaderboard"
+      "link": "https://minidino.vn",
+      "id": "website",
+      "labelVi": "Trang chủ",
+      "color": "#A6E2C0",
+      "iconIndex": 2,
+      "iconMode": "builtin",
+      "iconSize": 30
     },
     {
-      "label": "CLANS",
+      "label": "Join Discord",
       "image": "images/cards/2.webp",
-      "link": "https://minidino.vn/clans"
+      "link": "https://discord.gg/minidino",
+      "id": "discord",
+      "labelVi": "Tham gia Discord",
+      "color": "#B4B9FF",
+      "iconIndex": 3,
+      "iconMode": "builtin",
+      "iconSize": 30
     },
     {
-      "label": "WEBSITE",
+      "label": "Leaderboard",
       "image": "images/cards/3.webp",
-      "link": "https://minidino.vn"
+      "link": "https://minidino.vn/leaderboard",
+      "id": "leaderboard",
+      "labelVi": "Bảng xếp hạng",
+      "color": "#F3D18A",
+      "iconIndex": 0,
+      "iconMode": "builtin",
+      "iconSize": 30
     },
     {
-      "label": "DISCORD",
+      "label": "Clans",
       "image": "images/cards/4.webp",
-      "link": "https://discord.gg/minidino"
+      "link": "https://minidino.vn/clans",
+      "id": "clans",
+      "labelVi": "Clans",
+      "color": "#E1EBCF",
+      "iconIndex": 1,
+      "iconMode": "builtin",
+      "iconSize": 30
     }
   ],
   "buttons": [
@@ -130,30 +154,5 @@
   "description": "Miễn phí 100% · Công bằng · Hỗ trợ tận tâm",
   "titleStyle": {},
   "descriptionStyle": {},
-  "decorations": [
-    {
-      "before": "button2",
-      "x": 0,
-      "y": 0,
-      "w": 1024,
-      "h": 688,
-      "opacity": 85,
-      "keepRatio": false,
-      "speed": 8,
-      "name": "Tàn lửa 1",
-      "effect": "ember"
-    },
-    {
-      "before": "button2",
-      "x": 0,
-      "y": 0,
-      "w": 1032,
-      "h": 432,
-      "opacity": 85,
-      "keepRatio": false,
-      "speed": 8,
-      "name": "Bụi rừng 1",
-      "effect": "dust"
-    }
-  ]
+  "decorations": []
 }
