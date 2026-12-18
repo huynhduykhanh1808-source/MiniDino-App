@@ -301,6 +301,36 @@
   "description": "",
   "titleStyle": {},
   "descriptionStyle": {},
-  "decorations": [],
+  "decorations": [
+    {
+      "before": "button0",
+      "x": 5,
+      "y": 540,
+      "w": 996,
+      "h": 134,
+      "opacity": 85,
+      "keepRatio": false,
+      "speed": 3,
+      "name": "Tàn lửa 1",
+      "effect": "ember",
+      "density": 24,
+      "locked": true
+    },
+    {
+      "before": "button0",
+      "x": -26,
+      "y": 4,
+      "w": 1034,
+      "h": 460,
+      "opacity": 85,
+      "keepRatio": false,
+      "speed": 4,
+      "name": "Lá rơi 2",
+      "effect": "leaves",
+      "wind": 120,
+      "particleSize": 139,
+      "locked": true
+    }
+  ],
   "templateName": "1"
 }
