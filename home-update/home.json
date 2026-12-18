@@ -1,22 +1,22 @@
 {
   "banners": [
     {
-      "image": "images/banner/1.webp"
+      "image": "images/banner/472e8a3bdde84ebaf8c97bddd401b0bb00718f780993f5e586b900992dccdd41.webp"
     },
     {
-      "image": "images/banner/2.webp"
+      "image": "images/banner/6ab4a17334af2d2e5ae067f062a0a0b7481e782668a6c5ddb51bde6a575a4804.webp"
     },
     {
-      "image": "images/banner/3.webp"
+      "image": "images/banner/84bbc129e57e38c40549c2b594528999bd4f2c15a7b8fa74dfc0dfd574d988f0.webp"
     },
     {
-      "image": "images/banner/4.webp"
+      "image": "images/banner/38d71913217f315e0ed6bf8e2b10cc246d69cf1251eafb5fa457361209e74857.webp"
     }
   ],
   "cards": [
     {
       "label": "Homepage",
-      "image": "images/cards/1.webp",
+      "image": "images/cards/972aba850d39becf92891aab2e6370fb8787c784ceaa067bf24a40d2c69e4b21.webp",
       "link": "https://minidino.vn",
       "id": "website",
       "labelVi": "Trang chủ",
@@ -27,7 +27,7 @@
     },
     {
       "label": "Join Discord",
-      "image": "images/cards/2.webp",
+      "image": "images/cards/b061303632ec8bed47b91b648a59b10da3ddad816815b2d70a2f12fb4d2d9db4.webp",
       "link": "https://discord.gg/minidino",
       "id": "discord",
       "labelVi": "Tham gia Discord",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Leaderboard",
-      "image": "images/cards/3.webp",
+      "image": "images/cards/14830cb64da1903c20996e113fe83e0d25b72305aeef99a88e159bfa6dde0869.webp",
       "link": "https://minidino.vn/leaderboard",
       "id": "leaderboard",
       "labelVi": "Bảng xếp hạng",
@@ -49,7 +49,7 @@
     },
     {
       "label": "Clans",
-      "image": "images/cards/4.webp",
+      "image": "images/cards/6f8c2dea1a9f5f65c0e89d1ff7ef9a113e45fefa7a8762d6040ac38d0220e7f5.webp",
       "link": "https://minidino.vn/clans",
       "id": "clans",
       "labelVi": "Clans",
@@ -73,22 +73,55 @@
       "category": "Cộng đồng",
       "title": "Mini Dino – Cùng sinh tồn, cùng sẻ chia",
       "summary": "Sân chơi miễn phí, công bằng và thân thiện.",
-      "image": "images/news/1.webp",
+      "image": "images/news/72772cbd7115de31b96394d308073e6bab6ca61291c64900835be67c8902dcb0.webp",
       "author": "Mini Dino Team",
       "date": "",
       "visible": true,
       "blocks": [
         {
+          "type": "h2",
+          "text": "Một cộng đồng được xây dựng từ người chơi"
+        },
+        {
           "type": "p",
-          "text": "Mini Dino hướng đến một cộng đồng sinh tồn tôn trọng lẫn nhau. Mọi người chơi đều có cơ hội bình đẳng, không cần nạp tiền để có lợi thế."
+          "text": "Mini Dino là máy chủ The Isle Evrima dành cho những người yêu thích thế giới khủng long và trải nghiệm sinh tồn. Mỗi lần bước vào đảo là một hành trình khác nhau: tìm thức ăn, khám phá vùng đất mới, trưởng thành và gặp gỡ những người bạn. Chúng tôi muốn những trải nghiệm ấy trở thành lý do để mọi người quay lại, thay vì áp lực phải chi tiền để theo kịp người khác."
         },
         {
           "type": "h2",
-          "text": "Cùng xây dựng cộng đồng"
+          "text": "Cơ hội bình đẳng"
         },
         {
           "type": "p",
-          "text": "Hãy chia sẻ kinh nghiệm, hỗ trợ người mới và tôn trọng quy định máy chủ."
+          "text": "Mini Dino miễn phí 100%, không bán đặc quyền sinh tồn. Người mới và người chơi lâu năm đều có cơ hội phát triển bằng kinh nghiệm, sự kiên nhẫn và khả năng thích nghi. Một lần thất bại không phải là dấu chấm hết: đó là dịp để hiểu thêm về địa hình, tập tính của loài đang chơi và cách xử lý tình huống."
+        },
+        {
+          "type": "h2",
+          "text": "Tự do lựa chọn hành trình"
+        },
+        {
+          "type": "p",
+          "text": "Với tăng trưởng X3, người chơi có thể dành nhiều thời gian hơn để khám phá và tương tác. Bạn có thể sống độc lập, tìm một nhóm bạn hoặc xây dựng đàn của riêng mình. Tinh thần không luật trong sinh tồn khuyến khích người chơi tự quyết định cách ứng phó với môi trường và những cuộc chạm trán. Điều đó không đồng nghĩa với việc cổ vũ gian lận hay quấy rối ngoài trò chơi."
+        },
+        {
+          "type": "h2",
+          "text": "Cùng nhau học hỏi"
+        },
+        {
+          "type": "p",
+          "text": "Nếu đã có kinh nghiệm, hãy chia sẻ cách tìm nước, nhận biết tiếng gọi và chọn đường đi an toàn. Nếu mới bắt đầu, đừng ngại đặt câu hỏi. Một lời chỉ dẫn đúng lúc có thể giúp người khác tránh mất cả hành trình tăng trưởng. Khi chơi cùng đàn, hãy trao đổi trước về hướng di chuyển và hỗ trợ thành viên chưa quen địa hình."
+        },
+        {
+          "type": "h2",
+          "text": "Đội ngũ hỗ trợ và tiếng nói cộng đồng"
+        },
+        {
+          "type": "p",
+          "text": "Đội ngũ quản trị Mini Dino hướng đến việc hỗ trợ tận tâm và lắng nghe góp ý. Khi gặp lỗi, hãy mô tả rõ tình huống, thời điểm và kèm ảnh nếu có. Những phản hồi cụ thể giúp việc tìm nguyên nhân dễ dàng hơn. Hãy tham gia Discord để trao đổi kinh nghiệm, tìm bạn chơi và góp ý cho sự phát triển của server."
+        },
+        {
+          "type": "link",
+          "text": "Tham gia Discord Mini Dino",
+          "url": "https://discord.gg/minidino"
         }
       ],
       "cropRefWidth": 358,
@@ -100,22 +133,87 @@
       "category": "Cẩm nang",
       "title": "Hướng dẫn sinh tồn cơ bản trong The Isle",
       "summary": "Chuẩn bị cho hành trình sinh tồn của bạn.",
-      "image": "images/news/2.webp",
+      "image": "images/news/4ebcf74ada52cca0d3874641856f7313fd48e966f75057a562fc0417e96e3e99.webp",
       "author": "Mini Dino Team",
       "date": "",
       "visible": true,
       "blocks": [
         {
+          "type": "h2",
+          "text": "Bắt đầu từ lựa chọn phù hợp"
+        },
+        {
           "type": "p",
-          "text": "Quan sát môi trường, tìm nguồn nước và thức ăn phù hợp với loài đang chơi. Tránh những khu vực nguy hiểm khi chưa có kinh nghiệm."
+          "text": "Mở The Isle Evrima, tìm Mini Dino trong danh sách máy chủ và chọn loài phù hợp với cách chơi của bạn. Loài nhỏ thường dễ ẩn nấp hơn, trong khi loài lớn đòi hỏi nhiều thức ăn và thời gian phát triển. Hãy xem thông tin loài và các phím điều khiển trong phiên bản game hiện tại trước khi bắt đầu."
         },
         {
           "type": "h2",
-          "text": "Cùng xây dựng cộng đồng"
+          "text": "Những phút đầu tiên"
         },
         {
           "type": "p",
-          "text": "Lắng nghe âm thanh, giữ khoảng cách an toàn và tìm hiểu cơ chế của phiên bản trò chơi đang sử dụng."
+          "text": "Sau khi xuất hiện, quan sát xung quanh trước khi di chuyển. Tìm nơi có cây cối che chắn, ghi nhớ các mốc địa hình và tránh chạy liên tục. Ưu tiên xác định nguồn nước và thức ăn phù hợp. Không nên đi theo tiếng gọi lạ chỉ vì tò mò, đặc biệt khi khủng long còn nhỏ."
+        },
+        {
+          "type": "h2",
+          "text": "Thức ăn và dinh dưỡng"
+        },
+        {
+          "type": "p",
+          "text": "Khủng long ăn cỏ cần tìm thực vật phù hợp; loài ăn thịt cần tìm nguồn thức ăn theo cơ chế của loài. Theo dõi các chỉ số dinh dưỡng trong game thay vì chỉ quan tâm thanh đói. Nếu khu vực không có thức ăn phù hợp, hãy lên kế hoạch di chuyển khi vẫn còn đủ thể lực và nước. Không tranh giành xác mồi với đối thủ lớn hơn nếu chưa đánh giá được nguy cơ."
+        },
+        {
+          "type": "h2",
+          "text": "Nước và thể lực"
+        },
+        {
+          "type": "p",
+          "text": "Bờ sông có thể là nơi nguy hiểm. Quan sát mặt nước và hai bên bờ trước khi uống, tránh đứng quá lâu ở vị trí trống trải. Dành thể lực cho tình huống cần chạy thoát; đi bộ khi an toàn và nghỉ ở nơi có tầm quan sát tốt. Nếu bị thương, ưu tiên thoát khỏi giao tranh và theo dõi tình trạng của mình."
+        },
+        {
+          "type": "h2",
+          "text": "Tăng trưởng X3 tại Mini Dino"
+        },
+        {
+          "type": "p",
+          "text": "Tốc độ tăng trưởng X3 giúp rút ngắn hành trình phát triển, nhưng không loại bỏ nguy hiểm. Khủng long nhỏ vẫn cần thức ăn, nước và nơi trú ẩn. Đừng chủ quan vì tăng trưởng nhanh; hãy tận dụng thời gian để học địa hình và cách điều khiển loài đang chơi."
+        },
+        {
+          "type": "h2",
+          "text": "Di chuyển và nhận biết nguy hiểm"
+        },
+        {
+          "type": "p",
+          "text": "Lắng nghe tiếng bước chân, tiếng gọi và chuyển động quanh bụi cây. Tránh chạy qua khoảng trống khi chưa biết phía trước có gì. Khi phát hiện đối thủ, cân nhắc đường rút lui thay vì lập tức giao tranh. Không nhảy từ độ cao hoặc bơi qua vùng nước xa nếu chưa hiểu khả năng của loài."
+        },
+        {
+          "type": "h2",
+          "text": "Sinh tồn cùng đồng đội"
+        },
+        {
+          "type": "p",
+          "text": "Khi đi theo đàn, thống nhất hướng di chuyển và giữ khoảng cách đủ để không cản trở nhau. Người có kinh nghiệm có thể dẫn đường, còn thành viên mới nên báo khi thiếu nước hoặc thể lực. Không cần giao tranh mọi lúc; rút lui đúng thời điểm cũng là một kỹ năng sinh tồn."
+        },
+        {
+          "type": "h2",
+          "text": "Sử dụng MiniDino"
+        },
+        {
+          "type": "p",
+          "text": "App có các mục Bản đồ, Microphone, Garage, Skin Studio và Overlay. Hãy đăng nhập và kiểm tra tính năng nào khả dụng trên máy chủ và tài khoản của bạn. Chỉ bật HUD cần thiết, kiểm tra thiết bị âm thanh và phím tắt trước khi vào game. Nếu dữ liệu chưa xuất hiện, kiểm tra kết nối và trạng thái đăng nhập thay vì coi đó là dữ liệu thật."
+        },
+        {
+          "type": "h2",
+          "text": "Khi gặp lỗi hoặc thất bại"
+        },
+        {
+          "type": "p",
+          "text": "Nếu mất kết nối, ghi lại thông báo lỗi và kiểm tra mạng trước khi thử lại. Khi cần hỗ trợ, gửi thông tin cụ thể qua cộng đồng Mini Dino, không chia sẻ mật khẩu hoặc mã đăng nhập. Sau mỗi lần chết, hãy xem lại lựa chọn đường đi, thể lực và thời điểm giao tranh để rút kinh nghiệm. Các cơ chế và phím điều khiển có thể thay đổi theo bản cập nhật game."
+        },
+        {
+          "type": "link",
+          "text": "Tham gia Discord Mini Dino",
+          "url": "https://discord.gg/minidino"
         }
       ]
     },
@@ -124,60 +222,85 @@
       "category": "Giới thiệu",
       "title": "Miễn phí 100% – Công bằng cho mọi người",
       "summary": "Không nạp tiền, không đặc quyền trả phí.",
-      "image": "images/news/3.webp",
+      "image": "images/news/83acff706dfa038fa8f5ee06acb8a55ed285cb5d222ead28fe365e6d67b50bdf.webp",
       "author": "Mini Dino Team",
       "date": "",
       "visible": true,
       "blocks": [
         {
+          "type": "h2",
+          "text": "Miễn phí là nền tảng"
+        },
+        {
           "type": "p",
-          "text": "Mini Dino là sân chơi miễn phí. Chúng tôi coi sự công bằng và tinh thần cộng đồng là nền tảng."
+          "text": "Mini Dino được xây dựng với định hướng miễn phí 100%. Người chơi không phải nạp tiền để tham gia hoặc mua lợi thế sinh tồn. Chúng tôi muốn thành quả trong game đến từ kỹ năng, kinh nghiệm và những quyết định của người chơi, không phải khả năng chi trả."
         },
         {
           "type": "h2",
-          "text": "Cùng xây dựng cộng đồng"
+          "text": "Công bằng trong trải nghiệm"
         },
         {
           "type": "p",
-          "text": "Hãy cùng xây dựng môi trường chơi văn minh và hỗ trợ nhau trong quá trình sinh tồn."
+          "text": "Không ưu tiên đặc quyền trả phí là một nguyên tắc quan trọng của Mini Dino. Mọi người có thể lựa chọn cách chơi và học hỏi từ những lần thất bại. Công bằng không có nghĩa mọi loài đều mạnh như nhau: sự khác biệt về tốc độ, kích thước và khả năng sinh tồn là một phần của The Isle."
+        },
+        {
+          "type": "h2",
+          "text": "Tăng trưởng X3"
+        },
+        {
+          "type": "p",
+          "text": "Tăng trưởng nhanh hơn giúp giảm thời gian chờ đợi và tạo thêm cơ hội trải nghiệm các giai đoạn phát triển của khủng long. Người chơi có thể thử nhiều cách sinh tồn, học từ sai lầm và trở lại hành trình mới. Các nhu cầu cơ bản như thức ăn, nước và tránh nguy hiểm vẫn là yếu tố quan trọng."
+        },
+        {
+          "type": "h2",
+          "text": "Không luật – tự do sinh tồn"
+        },
+        {
+          "type": "p",
+          "text": "Mini Dino đề cao quyền tự quyết trong hành trình sinh tồn. Bạn có thể khám phá một mình, kết bạn hoặc tham gia đàn, lựa chọn tránh giao tranh hay đối đầu tùy tình huống. Tự do trong game không phải lời khuyến khích gian lận hoặc hành vi gây hại ngoài trò chơi."
+        },
+        {
+          "type": "h2",
+          "text": "Hỗ trợ tận tâm"
+        },
+        {
+          "type": "p",
+          "text": "Khi có vấn đề về kết nối, trải nghiệm hoặc app MiniDino, người chơi có thể trao đổi với đội ngũ quản trị qua cộng đồng. Hãy cung cấp thông tin rõ ràng để việc hỗ trợ hiệu quả hơn. Chúng tôi coi góp ý là cơ hội cải thiện, không phải lý do để phân biệt người chơi."
+        },
+        {
+          "type": "h2",
+          "text": "Một hệ sinh thái dành cho cộng đồng"
+        },
+        {
+          "type": "p",
+          "text": "MiniDino tập hợp các tiện ích như bản đồ, HUD, microphone, Garage và Skin Studio trong một ứng dụng. Khả năng sử dụng từng tính năng phụ thuộc vào trạng thái kết nối và cấu hình thực tế. Mục tiêu là giúp người chơi tiếp cận thông tin thuận tiện hơn mà vẫn giữ trải nghiệm sinh tồn làm trung tâm."
+        },
+        {
+          "type": "h2",
+          "text": "Cùng xây dựng Mini Dino"
+        },
+        {
+          "type": "p",
+          "text": "Một cộng đồng bền vững cần sự tham gia của mọi người. Hãy chia sẻ kinh nghiệm, góp ý về những điểm chưa tốt và giúp người mới làm quen với trò chơi. Bạn không cần đóng tiền để trở thành một phần của cộng đồng Mini Dino."
+        },
+        {
+          "type": "link",
+          "text": "Tham gia Discord Mini Dino",
+          "url": "https://discord.gg/minidino"
         }
       ]
     }
   ],
   "moving": true,
   "logo": {
-    "image": "images/logo/1.webp"
+    "image": "images/logo/9f64e5f22f4ca7fbdb1dccb5ee294c5ec7515d40676a57c7269c7286d9d144d6.webp"
   },
   "interval": 10,
   "dotColor": "#ffffff",
   "title": "Máy chủ The Isle Evrima vì cộng đồng",
-  "description": "Miễn phí 100% · Công bằng · Hỗ trợ tận tâm",
+  "description": "",
   "titleStyle": {},
   "descriptionStyle": {},
-  "decorations": [
-    {
-      "before": "button2",
-      "x": 0,
-      "y": 340,
-      "w": 1024,
-      "h": 348,
-      "opacity": 85,
-      "keepRatio": false,
-      "speed": 8,
-      "name": "Tàn lửa 1",
-      "effect": "ember"
-    },
-    {
-      "before": "button2",
-      "x": 0,
-      "y": 0,
-      "w": 1024,
-      "h": 431,
-      "opacity": 85,
-      "keepRatio": false,
-      "speed": 8,
-      "name": "Đom đóm 1",
-      "effect": "firefly"
-    }
-  ]
+  "decorations": [],
+  "templateName": "1"
 }
