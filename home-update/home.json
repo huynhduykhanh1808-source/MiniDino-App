@@ -331,6 +331,19 @@
       "particleSize": 110,
       "density": 24,
       "locked": true
+    },
+    {
+      "before": "button0",
+      "x": -3,
+      "y": -1,
+      "w": 1007,
+      "h": 468,
+      "opacity": 85,
+      "keepRatio": false,
+      "speed": 8,
+      "name": "Tuyết rơi 1",
+      "effect": "snow",
+      "density": 24
     }
   ],
   "templateName": "1"
