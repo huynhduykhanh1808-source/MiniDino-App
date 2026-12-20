@@ -314,7 +314,8 @@
       "name": "Tàn lửa 1",
       "effect": "ember",
       "density": 24,
-      "locked": true
+      "locked": false,
+      "particleSize": 64
     },
     {
       "before": "button0",
@@ -328,7 +329,8 @@
       "name": "Ánh vàng 1",
       "effect": "glow",
       "particleSize": 65,
-      "density": 24
+      "density": 24,
+      "locked": true
     }
   ],
   "templateName": "1"
