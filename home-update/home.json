@@ -305,30 +305,32 @@
     {
       "before": "button0",
       "x": 5,
-      "y": 540,
+      "y": 474,
       "w": 996,
-      "h": 134,
+      "h": 200,
       "opacity": 85,
       "keepRatio": false,
       "speed": 3,
       "name": "Tàn lửa 1",
       "effect": "ember",
       "density": 24,
-      "locked": true
+      "locked": false,
+      "particleSize": 60
     },
     {
       "before": "button0",
-      "x": 108,
-      "y": 392,
-      "w": 757,
-      "h": 129,
+      "x": 19,
+      "y": 372,
+      "w": 994,
+      "h": 246,
       "opacity": 85,
       "keepRatio": false,
-      "speed": 10,
+      "speed": 25,
       "name": "Ánh vàng 1",
       "effect": "glow",
-      "particleSize": 163,
-      "density": 24
+      "particleSize": 110,
+      "density": 24,
+      "locked": true
     }
   ],
   "templateName": "1"
