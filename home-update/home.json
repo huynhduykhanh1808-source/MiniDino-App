@@ -324,10 +324,10 @@
       "h": 129,
       "opacity": 85,
       "keepRatio": false,
-      "speed": 10,
+      "speed": 12,
       "name": "Ánh vàng 1",
       "effect": "glow",
-      "particleSize": 163,
+      "particleSize": 65,
       "density": 24
     }
   ],
