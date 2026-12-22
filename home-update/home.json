@@ -124,7 +124,7 @@
           "url": "https://discord.gg/minidino"
         }
       ],
-      "cropRefWidth": 359,
+      "cropRefWidth": 358,
       "cropX": 0,
       "cropY": 0
     },
@@ -291,7 +291,7 @@
       ]
     }
   ],
-  "moving": false,
+  "moving": true,
   "logo": {
     "image": "images/logo/9f64e5f22f4ca7fbdb1dccb5ee294c5ec7515d40676a57c7269c7286d9d144d6.webp"
   },
