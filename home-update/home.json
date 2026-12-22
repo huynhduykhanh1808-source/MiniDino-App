@@ -124,7 +124,7 @@
           "url": "https://discord.gg/minidino"
         }
       ],
-      "cropRefWidth": 358,
+      "cropRefWidth": 359,
       "cropX": 0,
       "cropY": 0
     },
@@ -291,7 +291,7 @@
       ]
     }
   ],
-  "moving": true,
+  "moving": false,
   "logo": {
     "image": "images/logo/9f64e5f22f4ca7fbdb1dccb5ee294c5ec7515d40676a57c7269c7286d9d144d6.webp"
   },
@@ -314,8 +314,7 @@
       "name": "Tàn lửa 1",
       "effect": "ember",
       "density": 24,
-      "locked": false,
-      "particleSize": 64
+      "locked": true
     },
     {
       "before": "button0",
@@ -329,8 +328,7 @@
       "name": "Ánh vàng 1",
       "effect": "glow",
       "particleSize": 65,
-      "density": 24,
-      "locked": true
+      "density": 24
     }
   ],
   "templateName": "1"
